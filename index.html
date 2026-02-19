@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Meet Desai — Full Stack Developer & Assistant Professor. Modern portfolio showcasing skills, projects and contact." />
+    <title>Meet Desai | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- ========== LOADER ========== -->
+    <div id="loader">
+        <div class="loader-ring"></div>
+        <span class="loader-text">Loading...</span>
+    </div>
+
+    <!-- ========== CURSOR ========== -->
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <!-- ========== NAV ========== -->
+    <header id="header">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <a href="#home" class="logo">Meet<span class="dot">.</span></a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="btn btn-sm nav-cta">Hire Me</a>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ========== HERO ========== -->
+        <section id="home" class="section hero-section">
+            <canvas id="particles-canvas"></canvas>
+
+            <div class="hero-content">
+                <p class="hero-sub reveal">👋 Hello, I'm</p>
+                <h1 class="hero-title reveal">
+                    <span class="gradient-text">Meet Desai</span>
+                </h1>
+                <h2 class="hero-role reveal">
+                    I'm a <span id="typed-text" class="typed-word"></span><span class="caret">|</span>
+                </h2>
+                <p class="hero-desc reveal">
+                    Passionate Full Stack Developer skilled in Java, Web Technologies,
+                    and building responsive modern applications. Currently working as an Assistant Professor.
+                </p>
+                <div class="hero-btns reveal">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                </div>
+                <div class="hero-socials reveal">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:meetwork@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image reveal">
+                <div class="avatar-ring">
+                    <div class="avatar-inner">
+                        <img src="Meet_Pro1.jpeg" alt="Meet Desai" class="avatar-photo" />
+                    </div>
+                </div>
+                <div class="floating-badge badge-html">Java</div>
+                <div class="floating-badge badge-css">MERN</div>
+                <div class="floating-badge badge-js">JS</div>
+                <div class="floating-badge badge-react">NodeJS</div>
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+                <span></span>
+            </a>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-tag">Get to know me</p>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card glass reveal">
+                        <div class="about-avatar-wrap">
+                            <div class="about-avatar">
+                                <img src="Meet_Pro1.jpeg" alt="Meet Desai" />
+                            </div>
+                            <div class="about-status">
+                                <span class="status-dot"></span> Available for work
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text reveal">
+                        <h3>Hi! I'm Meet Desai — a passionate <span class="gradient-text">Full-Stack Developer</span>
+                        </h3>
+                        <p>
+                            I am passionate about web development and teaching. I have completed my Master's in IT
+                            from Sardar Patel University and I'm currently working as an Assistant Professor.
+                        </p>
+                        <p>
+                            I enjoy creating modern web applications using the MERN stack. With expertise spanning
+                            front-end design to back-end architecture, I bring a holistic approach to every project.
+                        </p>
+
+                        <div class="about-stats">
+                            <div class="stat-card glass">
+                                <span class="stat-num" data-target="10">0</span><span class="stat-plus">+</span>
+                                <p>Projects Done</p>
+                            </div>
+                            <div class="stat-card glass">
+                                <span class="stat-num" data-target="3">0</span><span class="stat-plus">+</span>
+                                <p>Years Exp.</p>
+                            </div>
+                            <div class="stat-card glass">
+                                <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+                                <p>Happy Clients</p>
+                            </div>
+                        </div>
+
+                        <div class="about-info-grid">
+                            <div class="info-item"><i class="fa-solid fa-user"></i><span><strong>Name:</strong> Meet
+                                    Desai</span></div>
+                            <div class="info-item"><i
+                                    class="fa-solid fa-location-dot"></i><span><strong>Location:</strong> Anand,
+                                    Gujarat, India</span></div>
+                            <div class="info-item"><i class="fa-solid fa-envelope"></i><span><strong>Email:</strong>
+                                    meetwork@gmail.com</span></div>
+                            <div class="info-item"><i class="fa-solid fa-briefcase"></i><span><strong>Status:</strong>
+                                    Open to work</span></div>
+                        </div>
+
+                        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:24px;">
+                            <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Hire
+                                Me</a>
+                            <a href="Meet_Desai_CV.pdf" target="_blank" class="btn btn-outline"><i
+                                    class="fa-solid fa-download"></i> Download CV</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== RESUME / EDUCATION ========== -->
+        <section id="resume" class="section resume-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-tag">My background</p>
+                    <h2 class="section-title">Education & <span class="gradient-text">Training</span></h2>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-year">Training</span>
+                            <h3>Full Stack Web Developer</h3>
+                            <p><i class="fa-solid fa-building-columns"></i> Red &amp; White Multimedia Education,
+                                Vallabh Vidyanagar</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-year">2023</span>
+                            <h3>Master of Science in IT</h3>
+                            <p><i class="fa-solid fa-building-columns"></i> Sardar Patel University</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-year">Training</span>
+                            <h3>Java Full Stack Junior Developer</h3>
+                            <p><i class="fa-solid fa-building-columns"></i> Tata Strive, Anand</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-year">2021</span>
+                            <h3>Bachelor of Computer Applications</h3>
+                            <p><i class="fa-solid fa-building-columns"></i> Sardar Patel University</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS ========== -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-tag">What I work with</p>
+                    <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                </div>
+
+                <div class="skills-categories reveal">
+                    <button class="skill-cat-btn active" data-cat="all">All</button>
+                    <button class="skill-cat-btn" data-cat="frontend">Frontend</button>
+                    <button class="skill-cat-btn" data-cat="backend">Backend</button>
+                    <button class="skill-cat-btn" data-cat="language">Languages</button>
+                </div>
+
+                <div class="skills-grid" id="skills-grid">
+
+                    <div class="skill-card glass reveal" data-cat="frontend">
+                        <div class="skill-icon" style="background: linear-gradient(135deg,#e44d26,#f16529);">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-top"><span>HTML</span><span class="skill-pct">90%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card glass reveal" data-cat="frontend">
+                        <div class="skill-icon" style="background: linear-gradient(135deg,#264de4,#2965f1);">
+                            <i class="fa-brands fa-css3-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-top"><span>CSS</span><span class="skill-pct">85%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card glass reveal" data-cat="frontend">
+                        <div class="skill-icon" style="background: linear-gradient(135deg,#f0db4f,#e6b800);">
+                            <i class="fa-brands fa-js" style="color:#000;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-top"><span>JavaScript</span><span class="skill-pct">75%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card glass reveal" data-cat="backend">
+                        <div class="skill-icon" style="background: linear-gradient(135deg,#68a063,#3c873a);">
+                            <i class="fa-brands fa-node-js"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-top"><span>NodeJS</span><span class="skill-pct">70%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="70"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card glass reveal" data-cat="language">
+                        <div class="skill-icon" style="background: linear-gradient(135deg,#f89820,#c97d0a);">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-top"><span>Java</span><span class="skill-pct">80%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card glass reveal" data-cat="language">
+                        <div class="skill-icon" style="background: linear-gradient(135deg,#00599c,#0080c0);">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-top"><span>C / C++</span><span class="skill-pct">65%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="65"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS ========== -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-tag">What I've built</p>
+                    <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card glass reveal">
+                        <div class="project-img">
+                            <img src="Project1.jpg" alt="EduNexus" />
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="tag">MERN Stack</span><span class="tag">React</span><span
+                                    class="tag">Node.js</span>
+                            </div>
+                            <h3>EduNexus</h3>
+                            <p>Online learning platform with course management, student enrollment, and progress
+                                tracking features.</p>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-primary"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass reveal">
+                        <div class="project-img">
+                            <img src="Project2.webp" alt="Shop Management System" />
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">JSP</span>
+                            </div>
+                            <h3>Shop Management System</h3>
+                            <p>Inventory and billing management system with product tracking, sales reports, and user
+                                management.</p>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-primary"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-tag">Get in touch</p>
+                    <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-info reveal">
+                        <h3>Let's work together!</h3>
+                        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of
+                            your vision.</p>
+
+                        <div class="contact-items">
+                            <div class="contact-item glass">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <strong>Email</strong>
+                                    <p>meetwork8600@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item glass">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <p>+91 XXXXX XXXXX</p>
+                                </div>
+                            </div>
+                            <div class="contact-item glass">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <strong>Address</strong>
+                                    <p>Anand, Gujarat, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="mailto:meetwork@gmail.com" aria-label="Email"><i
+                                    class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass reveal" id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cf-name">Full Name</label>
+                                <input type="text" id="cf-name" name="fullname" placeholder="Your name" required />
+                                <span class="form-error" id="name-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="cf-email">Email Address</label>
+                                <input type="email" id="cf-email" name="email" placeholder="your@email.com" required />
+                                <span class="form-error" id="email-error"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="cf-subject">Subject</label>
+                            <input type="text" id="cf-subject" name="subject" placeholder="Project inquiry..." />
+                        </div>
+                        <div class="form-group">
+                            <label for="cf-message">Message</label>
+                            <textarea id="cf-message" name="message" rows="5"
+                                placeholder="Tell me about your project..." required></textarea>
+                            <span class="form-error" id="msg-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="send-btn">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                        <div class="form-success" id="form-success">
+                            <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon.
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="#home" class="logo">Meet<span class="dot">.</span></a>
+            <p>&copy; 2026 Meet Desai. Crafted with <span class="heart">❤️</span> in India.</p>
+            <a href="#home" class="back-top" id="back-top" aria-label="Back to top">
+                <i class="fa-solid fa-chevron-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
